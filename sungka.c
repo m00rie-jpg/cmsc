@@ -1,10 +1,8 @@
 /*
- * SUNGKA - a two-player Filipino board game
- * CMSC 11 Final Project
- *
- * Compile: gcc sungka.c -o sungka -lncurses
- * Run:     ./sungka
+ SUNGKA - a two-player Filipino board game
+ CMSC 11 Final Project
  */
+
 #include <ncurses.h>
 #include <string.h>
 #include <stdlib.h>
